@@ -106,3 +106,19 @@ details > :last-child { padding-bottom: 16px; }
 footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); padding: 22px 0 48px; margin-top: 44px; }
 footer a { color: var(--muted); }
 footer a:hover { color: var(--accent); }
+
+/* Home page */
+.wrap.wide { max-width: 1040px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; margin: 8px 0 12px; }
+.hero h1 { margin-top: 8px; }
+.features { list-style: none; padding: 0; margin: 18px 0 0; }
+.features li { position: relative; padding-left: 20px; margin-bottom: 10px; }
+.features li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0; }
+.phones img { display: block; width: 100%; height: auto; border-radius: 18px; border: 6px solid #05070b; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+.phones img:nth-of-type(2) { margin-top: 36px; }
+.phones figcaption { grid-column: 1 / -1; color: var(--muted); font-size: 13px; text-align: center; }
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; gap: 24px; }
+  .phones { max-width: 460px; margin: 0 auto; }
+}
