@@ -1,171 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SENT Decoder — Support</title>
-<style>
-  :root {
-    --fg: #1f2937;
-    --bg: #ffffff;
-    --muted: #4b5563;
-    --accent: #1d4ed8;
-    --border: #e5e7eb;
-    --code-bg: #f3f4f6;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --fg: #e5e7eb;
-      --bg: #0f172a;
-      --muted: #9ca3af;
-      --accent: #60a5fa;
-      --border: #1f2937;
-      --code-bg: #1e293b;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-    color: var(--fg);
-    background: var(--bg);
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 32px 22px 64px;
-    line-height: 1.6;
-    font-size: 16px;
-  }
-  h1 {
-    font-size: 28px;
-    margin-top: 0;
-    border-bottom: 2px solid var(--border);
-    padding-bottom: 12px;
-  }
-  h2 {
-    font-size: 19px;
-    color: var(--accent);
-    margin-top: 32px;
-    margin-bottom: 8px;
-  }
-  p { margin: 12px 0; }
-  ul { padding-left: 22px; }
-  li { margin: 6px 0; }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 16px 0;
-    font-size: 14px;
-  }
-  th, td {
-    border: 1px solid var(--border);
-    padding: 8px 12px;
-    text-align: left;
-  }
-  th {
-    background: var(--code-bg);
-    font-weight: 600;
-  }
-  hr {
-    margin: 32px 0;
-    border: none;
-    border-top: 1px solid var(--border);
-  }
-  .meta {
-    color: var(--muted);
-    font-size: 14px;
-    font-style: italic;
-  }
-  a { color: var(--accent); }
-  code {
-    font-family: "SF Mono", "Monaco", "Consolas", monospace;
-    font-size: 14px;
-    background: var(--code-bg);
-    padding: 1px 5px;
-    border-radius: 3px;
-  }
-  strong { font-weight: 600; }
-  .contact {
-    background: var(--code-bg);
-    border-radius: 8px;
-    padding: 16px 20px;
-    margin: 16px 0;
-  }
-  .nav {
-    margin-top: 24px;
-    font-size: 14px;
-  }
-</style>
+<script>/* The old GitHub Pages copy of this site forwards here. */
+if (location.hostname === 'evdiag.github.io') location.replace('https://sent.evdiag.net/support' + location.hash);</script>
+<title>Support &amp; feedback — SENT Decoder</title>
+<meta name="description" content="Questions, bug reports and ideas about the SENT Decoder app: send a message from this page or write to support@evdiag.net.">
+<link rel="canonical" href="https://sent.evdiag.net/support">
+<meta name="theme-color" content="#0f1117">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav><a href="index.html" class="brand">SENT DECODER</a><span class="navlinks"><a href="#feedback">Write to us</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></span></nav>
 
-<h1>SENT Decoder — Support</h1>
-<p class="meta"><strong>Last updated:</strong> 9 May 2026</p>
+<main id="main">
+<h1>Questions, bugs <em>and ideas</em></h1>
+<p class="sub">The developer reads every message and usually answers within 1–3 business days. Many answers are already in the questions below.</p>
 
-<h2>About SENT Decoder</h2>
-<p>SENT Decoder is a configuration and monitoring app for the SAE J2716 SENT Decoder hardware device. The app pairs with the hardware via Bluetooth Low Energy (BLE) or USB-C, lets you monitor decoded sensor signals in real time, and configure routing of the four analog outputs.</p>
+<section id="feedback" aria-labelledby="h-form">
+<h2 id="h-form">Send a message</h2>
+<p class="lead">For a bug, tell us what you did, what you expected and what happened instead. The app version and your phone model help us find it. If a screenshot would help, say so and we will ask for it when we reply.</p>
+<form class="cf" id="contactForm" novalidate>
+  <label for="cf-name">Your name <span class="opt">(optional)</span></label>
+  <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="120">
+  <label for="cf-email">Your email</label>
+  <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="cf-email-hint">
+  <p class="hint" id="cf-email-hint">So we can reply. Used for nothing else.</p>
+  <label for="cf-topic">What is it about?</label>
+  <select id="cf-topic" name="topic">
+    <option value="A question">A question</option>
+    <option value="Something is wrong / a bug">Something is wrong / a bug</option>
+    <option value="Bluetooth or connecting">Bluetooth or connecting</option>
+    <option value="An idea or feature request">An idea or feature request</option>
+    <option value="Something else">Something else</option>
+  </select>
+  <div class="row2">
+    <div>
+      <label for="cf-version">App version <span class="opt">(optional)</span></label>
+      <input id="cf-version" name="appVersion" type="text" maxlength="40" placeholder="e.g. v4.3.6" aria-describedby="cf-version-hint">
+      <p class="hint" id="cf-version-hint">Shown at the top of the app, next to SENT DECODER.</p>
+    </div>
+    <div>
+      <label for="cf-device">Phone and system <span class="opt">(optional)</span></label>
+      <input id="cf-device" name="device" type="text" maxlength="120" placeholder="e.g. Pixel 8, Android 15">
+    </div>
+  </div>
+  <label for="cf-message">Your message</label>
+  <textarea id="cf-message" name="message" rows="7" maxlength="5000" required></textarea>
+  <div class="hp" aria-hidden="true">
+    <label for="hp_check">Leave this field empty</label>
+    <input type="text" id="hp_check" name="hp_check" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other">
+  </div>
+  <button type="submit" class="btn">Send message</button>
+  <p class="status" id="cf-status" role="status" aria-live="polite"></p>
+  <p class="hint">We use your email only to answer you. <a href="privacy.html#website">Privacy policy</a></p>
+</form>
+<noscript><p class="hint">The form needs JavaScript. You can also write to <a href="mailto:support@evdiag.net?subject=SENT%20Decoder%20support">support@evdiag.net</a>.</p></noscript>
+<p class="hint">Prefer email? Write to <a href="mailto:support@evdiag.net?subject=SENT%20Decoder%20support">support@evdiag.net</a>.</p>
+</section>
 
-<h2>Getting started</h2>
-<ul>
-<li><strong>Hardware required:</strong> The SENT Decoder app requires the SENT Decoder hardware device. The app alone cannot decode SENT signals.</li>
-<li><strong>First connection:</strong> Power on the hardware, open the app, tap <strong>Scan</strong>, and select your device from the list. The app will remember the last connected device.</li>
-<li><strong>Demo mode:</strong> If you do not have the hardware yet, the app includes a built-in simulator. Tap <strong>Start simulation</strong> on the Scopes tab to see decoded sample signals.</li>
-</ul>
+<h2 id="faq">Common questions</h2>
 
-<h2>Common questions</h2>
+<h3>Getting started</h3>
+<details>
+  <summary>What do I need to use the app?</summary>
+  <p>SENT Decoder hardware. The app configures and monitors the hardware over Bluetooth Low Energy; the app alone cannot decode SENT signals. Bluetooth is the app's only link to the hardware.</p>
+</details>
+<details>
+  <summary>How do I connect to the hardware?</summary>
+  <p>Power on the hardware, open the app and tap <strong>Connect</strong> at the top right. The app scans for SENT Decoder hardware; choose your device in the list and tap <strong>Connect</strong>.</p>
+</details>
+<details>
+  <summary>Can I try the app without the hardware?</summary>
+  <p>Yes. Open the <strong>Configuration</strong> tab and switch on <strong>Demo mode</strong> in the Bluetooth card. The app then shows simulated data, with the banner "DEMO MODE — SIMULATED DATA, NOT A REAL DEVICE" for as long as it is on, so simulated data is never mistaken for a real device.</p>
+</details>
 
-<p><strong>Why is the app asking for Location permission on Android?</strong><br>
-Android 6.0 to 11 requires Location permission for any app that uses Bluetooth scanning, even when Location is not used by the app itself. SENT Decoder does <strong>not</strong> use, store, or transmit your location. On Android 12 and newer, only Bluetooth permissions are requested.</p>
+<h3>Bluetooth and permissions</h3>
+<details>
+  <summary>Why does the app ask for Location on Android?</summary>
+  <p>Android 6 to 11 require the Location permission for any app that scans for Bluetooth devices, even when the app never uses your location. SENT Decoder does not read, use or store your location. On Android 12 and newer it is not requested; only the Bluetooth ("Nearby devices") permission is.</p>
+</details>
+<details>
+  <summary>The scan finds no device</summary>
+  <ul>
+    <li>Check that the hardware is powered on.</li>
+    <li>Check that Bluetooth is on on your phone.</li>
+    <li>Android 12 and newer: check that the app has the "Nearby devices" permission (Settings → Apps → SENT Decoder → Permissions).</li>
+    <li>Android 6 to 11: check that the app has the Location permission and that Location is switched on in the phone's quick settings; Android returns no Bluetooth scan results without it.</li>
+    <li>Move closer to the hardware.</li>
+  </ul>
+  <p>Still nothing? <a href="#feedback">Send us a message</a> with the app version and your phone model.</p>
+</details>
 
-<p><strong>Why does Bluetooth scanning find no devices?</strong></p>
-<ul>
-<li>Make sure the SENT Decoder hardware is powered on and the BLE indicator is active</li>
-<li>Make sure Bluetooth is enabled on your phone</li>
-<li>On Android: confirm Location permission is granted in Settings → Apps → SENT Decoder → Permissions</li>
-<li>Try moving closer to the hardware (within 10 metres / 30 feet)</li>
-</ul>
+<h3>Using the app</h3>
+<details>
+  <summary>What do Write, Read and Save to EEPROM do?</summary>
+  <p>They are in the Device card on the <strong>Configuration</strong> tab:</p>
+  <ul>
+    <li><strong>Write configuration</strong> sends all channels from the app to the hardware.</li>
+    <li><strong>Read configuration</strong> takes over the configuration the hardware already has.</li>
+    <li><strong>Save to EEPROM</strong> makes the hardware keep its configuration across power cycles. Without it, the hardware may forget a written configuration when it is switched off.</li>
+  </ul>
+</details>
+<details>
+  <summary>Where do I find the app version?</summary>
+  <p>At the top of the app, next to SENT DECODER (for example v4.3.6). Please include it when you report a bug.</p>
+</details>
+<details>
+  <summary>How do I copy a configuration to another phone?</summary>
+  <p>On the <strong>Share</strong> tab, tap <strong>Copy</strong> to copy the configuration as <code>.sentcfg</code> text, send it to the other phone, and paste it into <strong>Import .sentcfg</strong> on the same tab there. It carries all SENT inputs and analog outputs.</p>
+</details>
 
-<p><strong>Why does the analog output bar show a different value than expected?</strong><br>
-If you have set a non-zero <strong>Bias</strong> in the Routing tab, the in-app oscilloscope shows the source signal plus the bias (matching what the physical DB15 pin outputs). The dashboard gauges and value bars always show the un-biased source value. The yellow highlighted "+NNN" badge indicates the bias amount.</p>
+<h3>Your data and privacy</h3>
+<details>
+  <summary>Does the app send my data anywhere?</summary>
+  <p>No. The app has no account, no analytics and no tracking, and it makes no internet connections. Sensor data goes only between your phone and your hardware, and your settings stay on your phone. The details are in the <a href="privacy.html">privacy policy</a>.</p>
+</details>
+<details>
+  <summary>How do I delete my data?</summary>
+  <p>Everything the app keeps is on your phone: clear the app's storage or uninstall the app. If you have written to us and want that conversation deleted, write to <a href="mailto:support@evdiag.net?subject=Privacy%20request">support@evdiag.net</a> with the subject "Privacy request".</p>
+</details>
+</main>
 
-<p><strong>How do I save and reload my configuration?</strong><br>
-Use the <strong>Presets</strong> tab to save up to 8 named configurations and reload any of them. Configurations include all SENT input settings, AO routing, scaling, and bias values.</p>
-
-<p><strong>What does the colour code mean?</strong></p>
-<ul>
-<li>Blue: SENT 1 Channel 1 / AO 1</li>
-<li>Red: SENT 1 Channel 2 / AO 2</li>
-<li>Green: SENT 2 Channel 1 / AO 3</li>
-<li>Yellow: SENT 2 Channel 2 / AO 4</li>
-<li>Orange: Slow channel data (SL16 to SL27)</li>
-</ul>
-
-<h2>Reporting a bug or requesting a feature</h2>
-<p>Please email a description of the issue, the app version (visible in the top status bar, e.g. "v3.2.8"), and your device model and OS version. Screenshots help a lot.</p>
-
-<div class="contact">
-<strong>Email support:</strong> <a href="mailto:roman@evdiag.net?subject=SENT%20Decoder%20Support">roman@evdiag.net</a><br>
-<strong>Response time:</strong> typically 1–3 business days
+<footer>SENT Decoder · © 2026 Roman Franta · <a href="index.html">Home</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
 </div>
 
-<h2>Hardware compatibility</h2>
-<p>The current app version supports SENT Decoder hardware Revision 7 (with MDBT50Q-P1MV2 BLE module and CP2102N USB-C interface). DB15 pinout follows the documented standard:</p>
-<table>
-<thead><tr><th>Pin</th><th>Signal</th></tr></thead>
-<tbody>
-<tr><td>1</td><td>+5 V supply (output)</td></tr>
-<tr><td>2–5</td><td>Analog outputs AO 1 to AO 4</td></tr>
-<tr><td>6</td><td>SENT input 1</td></tr>
-<tr><td>7</td><td>SENT input 2</td></tr>
-<tr><td>8–15</td><td>GND / reserved</td></tr>
-</tbody>
-</table>
-
-<h2>Privacy</h2>
-<p>SENT Decoder does not collect, store, or transmit any personal data. See the <a href="https://evdiag.github.io/sent-decoder-privacy/">Privacy Policy</a> for full details.</p>
-
-<hr>
-<p class="meta">SENT Decoder mobile app, version 3.x. Copyright © 2026 Roman Franta.</p>
-
-<p class="nav"><a href="https://evdiag.github.io/sent-decoder-privacy/">Privacy Policy</a></p>
-
+<script>
+(function () {
+  var form = document.getElementById('contactForm');
+  if (!form) return;
+  var status = document.getElementById('cf-status');
+  var btn = form.querySelector('button[type=submit]');
+  var T = {
+    sending: 'Sending…',
+    sent: 'Thank you — your message was sent. We will answer by email.',
+    missing: 'Please add your email and a message.',
+    bad_email: 'That email address does not look right.',
+    too_short: 'Please add a little more detail so we can help.',
+    fallback: 'We could not send that just now. Please write to support@evdiag.net.',
+    network: 'No connection. Please try again, or write to support@evdiag.net.'
+  };
+  function field(n) { return form.elements.namedItem(n); }
+  function show(msg, kind) { status.textContent = msg; status.className = 'status' + (kind ? ' ' + kind : ''); }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = field('email').value.trim(), message = field('message').value.trim();
+    if (!email || !message) { show(T.missing, 'err'); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { show(T.bad_email, 'err'); return; }
+    if (message.length < 10) { show(T.too_short, 'err'); return; }
+    btn.disabled = true; show(T.sending, '');
+    var payload = {
+      name: field('name').value, email: email, topic: field('topic').value,
+      appVersion: field('appVersion').value, device: field('device').value,
+      message: field('message').value, hp_check: field('hp_check').value
+    };
+    fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (r) {
+        return r.json().catch(function () { return {}; })
+          .then(function (d) { return { ok: r.ok && d && d.ok === true, d: d || {} }; });
+      })
+      .then(function (x) {
+        if (x.ok) { form.reset(); show(T.sent, 'ok'); }
+        else { show(T[x.d.code] || T.fallback, 'err'); }
+      }, function () { show(T.network, 'err'); })
+      .then(function () { btn.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,11 @@
+# Cloudflare Pages header rules (ignored by GitHub Pages).
+# The site loads nothing from any other host, so the policy can be strict.
+# 'unsafe-inline' is for the small inline scripts (the github.io forward and
+# the support form). The form posts to /api/contact on this same host.
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), camera=(), microphone=()
+  Strict-Transport-Security: max-age=15552000
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
